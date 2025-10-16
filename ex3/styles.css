@@ -1,0 +1,50 @@
+/* --- Global Styles & Fixed Width --- */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f0f0f0;
+}
+
+.container {
+    /* Define the overall fixed width of the page */
+    width: 960px; /* Example fixed width */
+    margin: 20px auto; /* Center the container horizontally */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+    border: 1px solid #ccc;
+}
+
+/* --- Common Block Styles --- */
+header, footer, .main-area > * {
+    padding: 20px;
+    border: 1px solid #ddd;
+    text-align: center;
+    box-sizing: border-box; /* Include padding/border in element's total width/height */
+}
+
+header, footer {
+    background-color: #e0e0e0;
+    height: 80px; /* Example fixed height */
+    border-left: none;
+    border-right: none;
+}
+
+/* --- Flexbox Implementation for 3 Columns --- */
+.main-area {
+    display: flex;
+    /* Flex-direction is row by default, arranging children horizontally */
+    min-height: 500px; /* Example height for visibility */
+}
+
+/* --- Column Sizing --- */
+
+.sidebar-a, .sidebar-b {
+    width: 200px; /* Example fixed width for sidebars */
+    background-color: #f8f8f8;
+}
+
+.main-content {
+    /* flex-grow: 1 means it will expand to take up all available space */
+    flex-grow: 1; 
+    background-color: #ffffff;
+}

@@ -1,0 +1,153 @@
+/* --- Global Styles và Container --- */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #eee;
+}
+
+.container {
+    width: 800px; 
+    margin: 0 auto;
+    border: 1px solid #E0C29A; 
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* --- HEADER Styling --- */
+header {
+    background-color: #fdfdfd; 
+    padding: 10px 20px;
+    border-bottom: 2px solid orange; 
+}
+
+.logo-and-title {
+    display: flex;
+    align-items: flex-end; 
+}
+
+header img {
+    height: 90px; 
+    margin-right: 10px; 
+}
+
+header h1 {
+    color: orange;
+    margin: 0;
+    font-size: 2.5em; 
+    line-height: 1; 
+}
+
+header p {
+    color: #000; 
+    font-style: italic;
+    margin: 0;
+    font-size: 1.1em;
+    font-weight: bold; 
+    line-height: 1; 
+}
+
+/* --- MAIN CONTENT FLEXBOX --- */
+.main-content-flex {
+    display: flex;
+    padding: 20px 20px 0 20px; 
+    gap: 20px; 
+}
+
+/* --- LEFT COLUMN (SPEAKERS) --- */
+.left-column {
+    flex: 2; /* Cột trái chiếm phần lớn */
+    padding-right: 10px; /* Tạo khoảng trống nhỏ giữa nội dung và cột phải */
+}
+
+.left-column h2 {
+    color: #000;
+    padding-bottom: 2px;
+    margin-top: 0;
+    font-size: 1.5em;
+}
+
+.left-column h3 {
+    color: #990000; 
+    margin-top: 25px;
+    font-size: 1.3em;
+}
+
+.left-column ul {
+    list-style-type: disc;       
+    padding-left: 25px;           
+    margin: 0;
+}
+
+.left-column li {
+    line-height: 1.6;
+    margin-bottom: 5px;
+    padding-left: 5px;            
+}
+
+
+.left-column li::marker {
+    color: #990000;              
+    font-size: 1.1em;
+}
+
+/* Định dạng phần tháng */
+.left-column li strong {
+    font-weight: bold;
+    width: 100px;
+    display: inline-block;
+}
+
+/* Định dạng tên diễn giả */
+.left-column li a {
+    color: #cc0000;               
+    text-decoration: underline;   
+    text-decoration-thickness: 1.5px; 
+    text-underline-offset: 2px;   
+    transition: color 0.3s ease, text-decoration-color 0.3s ease;
+}
+
+/* Khi rê chuột vào tên */
+.left-column li a:hover {
+    color: #ffcc00;            
+}
+
+
+.contact {
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* --- RIGHT COLUMN (NOTES) --- */
+.right-column {
+    flex: 1; 
+    background-color: #fcf1d5; 
+    padding: 10px; 
+    border: 1px solid #dcb; 
+    height: fit-content;
+
+}
+
+.right-column h4 {
+    color: #990000; 
+    margin: 0;
+    padding-bottom: 5px;
+    font-size: 1.2em;
+}
+
+.sub-heading {
+    color: #990000; 
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+/* --- FOOTER --- */
+footer {
+    /* Đặt footer sát viền dưới của container */
+    padding: 10px 20px;
+    text-align: right;
+    font-size: 0.8em;
+    margin-top: 20px; /* Khoảng trống phía trên footer */
+        border-top: 1px solid orange; 
+}
